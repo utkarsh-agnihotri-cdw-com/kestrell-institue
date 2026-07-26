@@ -3,6 +3,7 @@ import {
   loadFooter,
   decorateIcons,
   decorateSections,
+  decorateBlock,
   decorateBlocks,
   decorateTemplateAndTheme,
   waitForFirstImage,
@@ -119,6 +120,9 @@ export function decorateMain(main) {
   buildAutoBlocks(main);
   decorateSections(main);
   decorateBlocks(main);
+  // Nested blocks authored inside columns (UE column filter)
+  main.querySelectorAll('.columns > div > div > div[class]:not(.block)')
+    .forEach((el) => decorateBlock(el));
   decorateButtons(main);
 }
 

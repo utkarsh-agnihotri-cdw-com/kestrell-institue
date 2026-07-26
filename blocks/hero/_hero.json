@@ -21,6 +21,23 @@
       "id": "hero",
       "fields": [
         {
+          "component": "select",
+          "name": "classes",
+          "label": "Variant",
+          "valueType": "string",
+          "value": "home",
+          "options": [
+            {
+              "name": "Home",
+              "value": "home"
+            },
+            {
+              "name": "Page",
+              "value": "page"
+            }
+          ]
+        },
+        {
           "component": "reference",
           "valueType": "string",
           "name": "image",

@@ -15,7 +15,15 @@
       "hero",
       "cards",
       "columns",
-      "fragment"
+      "fragment",
+      "stats",
+      "feature",
+      "logo-strip",
+      "offer-list",
+      "timeline",
+      "tags",
+      "job-list",
+      "form"
     ]
   },
   {
@@ -36,7 +44,52 @@
       "text",
       "image",
       "button",
-      "title"
+      "title",
+      "form",
+      "offer-list",
+      "timeline"
+    ]
+  },
+  {
+    "id": "feature",
+    "components": [
+      "feature-item"
+    ]
+  },
+  {
+    "id": "job-list",
+    "components": [
+      "job"
+    ]
+  },
+  {
+    "id": "logo-strip",
+    "components": [
+      "logo"
+    ]
+  },
+  {
+    "id": "offer-list",
+    "components": [
+      "offer"
+    ]
+  },
+  {
+    "id": "stats",
+    "components": [
+      "stat"
+    ]
+  },
+  {
+    "id": "tags",
+    "components": [
+      "tag"
+    ]
+  },
+  {
+    "id": "timeline",
+    "components": [
+      "timeline-item"
     ]
   }
 ]

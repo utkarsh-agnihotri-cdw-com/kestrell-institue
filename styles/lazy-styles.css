@@ -1,1 +1,59 @@
 /* add global styles that can be loaded post LCP here */
+
+/* eyebrow helper when authored as a short uppercase paragraph */
+main .default-content-wrapper > p:has(+ h1),
+main .default-content-wrapper > p:has(+ h2) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+main .default-content-wrapper > p:has(+ h1)::before,
+main .default-content-wrapper > p:has(+ h2)::before {
+  content: '';
+  width: 1.5rem;
+  height: 2px;
+  background: var(--teal);
+}
+
+/* lede: first paragraph after a heading in section intros */
+main .default-content-wrapper > h1 + p,
+main .default-content-wrapper > h2 + p {
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  font-weight: 300;
+  line-height: 1.85;
+  color: var(--muted);
+  max-width: 38rem;
+}
+
+main .section.centered .default-content-wrapper > h1 + p,
+main .section.centered .default-content-wrapper > h2 + p {
+  margin-inline: auto;
+}
+
+main .section.ink .default-content-wrapper > p:has(+ h1),
+main .section.ink .default-content-wrapper > p:has(+ h2),
+main .section.teal .default-content-wrapper > p:has(+ h1),
+main .section.teal .default-content-wrapper > p:has(+ h2) {
+  color: rgb(255 255 255 / 55%);
+}
+
+main .section.ink .default-content-wrapper > p:has(+ h1)::before,
+main .section.ink .default-content-wrapper > p:has(+ h2)::before,
+main .section.teal .default-content-wrapper > p:has(+ h1)::before,
+main .section.teal .default-content-wrapper > p:has(+ h2)::before {
+  background: var(--glow);
+}
+
+main .section.ink .default-content-wrapper > h1 + p,
+main .section.ink .default-content-wrapper > h2 + p,
+main .section.teal .default-content-wrapper > h1 + p,
+main .section.teal .default-content-wrapper > h2 + p {
+  color: rgb(255 255 255 / 72%);
+}

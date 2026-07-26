@@ -9,7 +9,8 @@
             "resourceType": "core/franklin/components/columns/v1/columns",
             "template": {
               "columns": "2",
-              "rows": "1"
+              "rows": "1",
+              "model": "columns"
             }
           }
         }
@@ -20,6 +21,31 @@
     {
       "id": "columns",
       "fields": [
+        {
+          "component": "select",
+          "name": "classes",
+          "label": "Variant",
+          "valueType": "string",
+          "value": "",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "Split",
+              "value": "split"
+            },
+            {
+              "name": "Image Copy",
+              "value": "image-copy"
+            },
+            {
+              "name": "Form Split",
+              "value": "form-split"
+            }
+          ]
+        },
         {
           "component": "text",
           "valueType": "number",
@@ -50,7 +76,10 @@
         "text",
         "image",
         "button",
-        "title"
+        "title",
+        "form",
+        "offer-list",
+        "timeline"
       ]
     }
   ]

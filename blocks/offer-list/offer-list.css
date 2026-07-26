@@ -1,0 +1,34 @@
+.offer-list .offer-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.offer-list .offer-rows li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 1.05rem;
+}
+
+.offer-list .offer-rows li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.offer-list .offer-rows strong {
+  font-family: var(--heading-font-family);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.offer-list .offer-rows span {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+  white-space: nowrap;
+  align-self: center;
+}

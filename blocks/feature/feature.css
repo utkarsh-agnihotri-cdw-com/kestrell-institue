@@ -1,0 +1,71 @@
+.feature .feature-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.feature .feature-main,
+.feature .feature-side {
+  position: relative;
+  min-height: 280px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.feature .feature-main {
+  min-height: 420px;
+}
+
+.feature .feature-main picture,
+.feature .feature-main img,
+.feature .feature-side picture,
+.feature .feature-side img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.feature .feature-copy {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1.5rem;
+  background: linear-gradient(transparent, rgb(14 26 23 / 90%));
+  color: #fff;
+  z-index: 1;
+}
+
+.feature .feature-copy h2,
+.feature .feature-copy h3,
+.feature .feature-copy h4 {
+  color: #fff;
+  margin-bottom: 0.35rem;
+}
+
+.feature .feature-copy p {
+  margin: 0;
+  color: rgb(255 255 255 / 75%);
+  font-weight: 300;
+  font-size: 0.95rem;
+}
+
+.feature .feature-tag {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--glow);
+}
+
+.feature .feature-side-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (width >= 900px) {
+  .feature .feature-stack {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+}

@@ -1,0 +1,82 @@
+.form .form-intro {
+  margin-bottom: 1.5rem;
+}
+
+.form .form-intro p:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.form .form-intro p:first-child::before {
+  content: '';
+  width: 1.5rem;
+  height: 2px;
+  background: var(--teal);
+}
+
+.form .form-field {
+  margin-bottom: 1rem;
+}
+
+.form .form-field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.form .form-field input,
+.form .form-field select,
+.form .form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--mist);
+  font: inherit;
+  color: var(--ink);
+  border-radius: 2px;
+}
+
+.form .form-field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.form .form-row {
+  display: grid;
+  gap: 1rem;
+}
+
+.form .form-status {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.form .form-status.success {
+  color: var(--teal);
+}
+
+.form .form-status.error {
+  color: #9b1c1c;
+}
+
+.form button.button {
+  margin-top: 0.5rem;
+}
+
+@media (width >= 600px) {
+  .form .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

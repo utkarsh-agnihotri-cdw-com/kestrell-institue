@@ -33,6 +33,38 @@
             {
               "name": "Highlight",
               "value": "highlight"
+            },
+            {
+              "name": "Mist",
+              "value": "mist"
+            },
+            {
+              "name": "Sand",
+              "value": "sand"
+            },
+            {
+              "name": "Ink",
+              "value": "ink"
+            },
+            {
+              "name": "Teal",
+              "value": "teal"
+            },
+            {
+              "name": "Tight",
+              "value": "tight"
+            },
+            {
+              "name": "Centered",
+              "value": "centered"
+            },
+            {
+              "name": "Full Bleed",
+              "value": "full-bleed"
+            },
+            {
+              "name": "Split",
+              "value": "split"
             }
           ]
         }
@@ -50,7 +82,15 @@
         "hero",
         "cards",
         "columns",
-        "fragment"
+        "fragment",
+        "stats",
+        "feature",
+        "logo-strip",
+        "offer-list",
+        "timeline",
+        "tags",
+        "job-list",
+        "form"
       ]
     }
   ]
